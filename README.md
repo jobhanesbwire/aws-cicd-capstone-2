@@ -40,6 +40,6 @@ The following screenshots capture the main steps taken during the setup and depl
     ![CodeBuild project created](screenshots/11-codebuild-project-created-well.jpeg)
 
 12. CodeDeploy was reached, but the account was stopped during the process.
-    ![CodeDeploy account issue](screenshots/12-while-going-to-code-deploy,-my-account-keeps-on-stopping-here.jpeg)
+    ![CodeDeploy account issue](screenshots/12-while-going-to-code-deploy-my-account-keeps-on-stopping-here.jpeg)
 
 Overall, the setup focused on preparing the AWS infrastructure, building the application, and configuring the deployment pipeline for automated delivery. The screenshots show the major milestones and one issue encountered while progressing through CodeDeploy.
