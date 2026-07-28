@@ -1,0 +1,20 @@
+{
+  "name": "aws-cicd-capstone",
+  "version": "1.0.0",
+  "description": "Node.js application for an end-to-end AWS CI/CD capstone",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
